@@ -6,5 +6,12 @@ Homebrew casks for [MCP Fingerprint](https://fingerprint.brendenehlers.com/).
 brew install --cask brendenehlers/tap/mcp-fingerprint
 ```
 
-The cask is updated automatically by the release workflow in
-[brendenehlers/mcp-fingerprint](https://github.com/brendenehlers/mcp-fingerprint). Don't edit it here.
+To find it with `brew search`, tap and trust this repository first:
+
+```sh
+brew tap brendenehlers/tap
+brew trust brendenehlers/tap
+brew search mcp-fingerprint
+```
+
+Each release updates the cask and publishes its download here automatically. Don't edit the cask by hand.
